@@ -273,30 +273,6 @@ The trajectory planner implements a **minimum-jerk optimization** approach with 
 └─────────────────────────────────────────────────────────────┘
 ```
 
-## Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@mastersthesis{trajectory_planning_2026,
-  author = {[Ethan Serapio]},
-  title = {Minimum-Jerk Trajectory Optimization for Autonomous UAV Navigation Through Constrained Indoor Environments},
-  school = {University of the Philippines},
-  year = {2026},
-  type = {ME 298 Course Requirement},
-  note = {ME 298 Project}
-}
-```
-
-## License
-
-All Rights Reserved by the Author for the program script and manuscript
-
-## Author
-
-- **Primary Author**: [Ethan Serapio]
-- **Institution**: University of the Philippines - National Graduate School of Engineering
-
 ## Known Limitations
 
 1. **Jerk Constraint Dominance**: Current uniform 10 m/s³ jerk limit causes severe underutilization of velocity (5.6%) and acceleration (25.1%) capabilities, extending mission duration 3-5× beyond platform capabilities.
@@ -317,5 +293,28 @@ All Rights Reserved by the Author for the program script and manuscript
 - **Real-Time Replanning**: Dynamic obstacle avoidance via onboard perception
 
 ---
+
+## Citation
+
+If you use this code in your research, please cite:
+
+```bibtex
+@misc{trajectory_planning_2026,
+  author = {Serapio, Ethan},
+  title = {Minimum-Jerk Trajectory Optimization for Autonomous UAV Navigation Through Constrained Indoor Environments},
+  year = {2026},
+  howpublished = {ME 298 Course Project, University of the Philippines},
+  note = {Graduate course requirement}
+}
+```
+
+## License
+
+All Rights Reserved by the Author for the program script and manuscript
+
+## Author
+
+- **Primary Author**: Ethan Serapio
+- **Institution**: University of the Philippines - National Graduate School of Engineering
 
 **For questions or issues, please contact: Ethan Serapio | ebserapio.p6@gmail.com | ebserapio1@up.edu.ph**
