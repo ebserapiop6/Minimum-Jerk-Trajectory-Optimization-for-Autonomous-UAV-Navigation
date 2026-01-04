@@ -1,0 +1,10 @@
+{
+  "targetLLA": {
+    "testcase_id": "testcaseb",
+    "testcase_params": {
+      "altitude": 3.5,
+      "length_long": 8.0,
+      "path_width": 4.0
+    }
+  }
+}

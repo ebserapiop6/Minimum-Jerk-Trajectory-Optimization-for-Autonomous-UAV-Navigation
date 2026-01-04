@@ -1,0 +1,10 @@
+{
+  "targetLLA": {
+    "testcase_id": "testcasea",
+    "testcase_params": {
+      "altitude": 3.0,
+      "circumference_min": 6.0,
+      "circumference_max": 10.0
+    }
+  }
+}
